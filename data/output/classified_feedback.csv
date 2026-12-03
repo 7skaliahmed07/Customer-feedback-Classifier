@@ -1,0 +1,11 @@
+sentiment,category,priority,summary,human_review,customer_id,feedback
+Positive,Delivery,Low,Customer received their order quickly and is very satisfied with the product quality.,False,101,The delivery was very fast and the product quality is excellent.
+Negative,Payment,High,Customer was charged for an order but did not receive a confirmation.,True,102,My payment was deducted but I never received an order confirmation.
+Neutral,Product,Low,Customer finds the product acceptable but unremarkable.,False,103,"The product is okay, nothing special."
+Negative,Delivery,High,Customer is upset about a seven-day delay in order delivery and lack of response from support.,True,104,I have been waiting for my order for seven days. Nobody is responding.
+Positive,Support,Low,Customer praised the support team for quickly and helpfully resolving their issue.,False,105,The customer support team was very helpful and resolved my issue quickly.
+Negative,Product,Medium,Customer reports that the headphones stopped working after just two days.,True,106,The headphones stopped working after two days.
+Negative,Product,High,Customer received the wrong item and is demanding an immediate replacement.,True,107,I received the wrong product. I want a replacement immediately.
+Positive,Support,Low,Customer expressed satisfaction with the excellent service.,False,108,Everything was fine. Thank you for the excellent service.
+Negative,Payment,High,Customer reports being charged twice for a single order.,True,109,I was charged twice for the same order.
+Neutral,Delivery,Low,"Customer reported damaged delivery packaging, but the product itself is functioning properly.",False,110,The delivery packaging was damaged but the product is working.
