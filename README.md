@@ -20,6 +20,8 @@ This project uses an LLM to automatically analyse customer feedback and transfor
 - Export classified results into a CSV file.
 
 ## Architecture
+![Customer Feedback Classifier Architecture](Architecture.png)
+
 
 ```text
 Customer Feedback CSV
